@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="联系安徽数智互娱科技有限公司">
+    <title>联系我们 - 安徽数智互娱科技有限公司</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .contact-section {
+            padding: 100px 20px;
+            background: var(--bg-light);
+        }
+
+        .contact-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+        }
+
+        .contact-info {
+            background: white;
+            padding: 50px;
+            border-radius: 20px;
+        }
+
+        .contact-info h2 {
+            font-size: 32px;
+            margin-bottom: 30px;
+            color: var(--secondary-color);
+        }
+
+        .info-item {
+            margin-bottom: 30px;
+        }
+
+        .info-item h3 {
+            font-size: 18px;
+            font-weight: 600;
+            margin-bottom: 10px;
+            color: var(--text-color);
+        }
+
+        .info-item p {
+            color: var(--light-text);
+            line-height: 1.6;
+        }
+
+        .contact-form-container {
+            background: white;
+            padding: 50px;
+            border-radius: 20px;
+        }
+
+        .contact-form-container h2 {
+            font-size: 32px;
+            margin-bottom: 30px;
+            color: var(--secondary-color);
+        }
+
+        .form-group {
+            margin-bottom: 25px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 500;
+            color: var(--text-color);
+        }
+
+        .form-group input,
+        .form-group textarea,
+        .form-group select {
+            width: 100%;
+            padding: 12px 16px;
+            border: 1px solid var(--border-color);
+            border-radius: 10px;
+            font-size: 16px;
+            font-family: inherit;
+            transition: var(--transition);
+        }
+
+        .form-group input:focus,
+        .form-group textarea:focus,
+        .form-group select:focus {
+            outline: none;
+            border-color: var(--primary-color);
+            box-shadow: 0 0 0 3px rgba(0, 113, 227, 0.1);
+        }
+
+        .form-group textarea {
+            resize: vertical;
+            min-height: 120px;
+        }
+
+        .form-submit {
+            width: 100%;
+            padding: 15px;
+            background: var(--primary-color);
+            color: white;
+            border: none;
+            border-radius: 10px;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+
+        .form-submit:hover {
+            background: #0077ed;
+            transform: translateY(-2px);
+            box-shadow: 0 10px 30px rgba(0, 113, 227, 0.3);
+        }
+
+        .map-container {
+            padding: 60px 20px;
+            background: white;
+        }
+
+        .map-placeholder {
+            max-width: 1200px;
+            margin: 0 auto;
+            height: 400px;
+            background: var(--bg-light);
+            border-radius: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--light-text);
+        }
+
+        @media (max-width: 968px) {
+            .contact-container {
+                grid-template-columns: 1fr;
+                gap: 30px;
+            }
+
+            .contact-info,
+            .contact-form-container {
+                padding: 30px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">数智互娱</a>
+            <ul class="nav-menu">
+                <li><a href="index.html">首页</a></li>
+                <li><a href="products.html">产品服务</a></li>
+                <li><a href="solutions.html">解决方案</a></li>
+                <li><a href="about.html">关于我们</a></li>
+                <li><a href="contact.html" class="active">联系我们</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero" style="min-height: 50vh;">
+        <div class="hero-content">
+            <h1 class="hero-title fade-in">联系我们</h1>
+            <p class="hero-subtitle fade-in-delay-1">期待与您的合作</p>
+        </div>
+    </section>
+
+    <section class="contact-section">
+        <div class="contact-container">
+            <div class="contact-info">
+                <h2>联系方式</h2>
+                <div class="info-item">
+                    <h3>📍 公司地址</h3>
+                    <p>安徽省合肥市高新技术开发区</p>
+                </div>
+                <div class="info-item">
+                    <h3>📞 联系电话</h3>
+                    <p>+86 187 1516 7070</p>
+                </div>
+                <div class="info-item">
+                    <h3>✉️ 电子邮箱</h3>
+                    <p>info@ahszhy.tech</p>
+                    <p>support@ahszhy.tech</p>
+                </div>
+                <div class="info-item">
+                    <h3>🕐 工作时间</h3>
+                    <p>周一至周五：9:00 - 18:00</p>
+                    <p>周六至周日：休息</p>
+                </div>
+                <div class="info-item">
+                    <h3>💬 在线咨询</h3>
+                    <p>微信公众号：数智互娱</p>
+                    <p>企业微信：联系客服</p>
+                </div>
+            </div>
+
+            <div class="contact-form-container">
+                <h2>在线留言</h2>
+                <form id="contact-form">
+                    <div class="form-group">
+                        <label for="name">姓名 *</label>
+                        <input type="text" id="name" name="name" required placeholder="请输入您的姓名">
+                    </div>
+                    <div class="form-group">
+                        <label for="company">公司名称</label>
+                        <input type="text" id="company" name="company" placeholder="请输入您的公司名称">
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">联系电话 *</label>
+                        <input type="tel" id="phone" name="phone" required placeholder="请输入您的联系电话">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">电子邮箱 *</label>
+                        <input type="email" id="email" name="email" required placeholder="请输入您的电子邮箱">
+                    </div>
+                    <div class="form-group">
+                        <label for="service">咨询服务</label>
+                        <select id="service" name="service">
+                            <option value="">请选择咨询服务类型</option>
+                            <option value="智能互动平台">智能互动平台</option>
+                            <option value="数字娱乐解决方案">数字娱乐解决方案</option>
+                            <option value="企业数字化平台">企业数字化平台</option>
+                            <option value="云计算服务">云计算服务</option>
+                            <option value="大数据分析">大数据分析</option>
+                            <option value="技术咨询">技术咨询</option>
+                            <option value="其他">其他</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">留言内容 *</label>
+                        <textarea id="message" name="message" required placeholder="请详细描述您的需求..."></textarea>
+                    </div>
+                    <button type="submit" class="form-submit">提交留言</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <section class="map-container">
+        <div class="container" style="text-align: center; margin-bottom: 40px;">
+            <h2 class="section-title" style="font-size: 36px;">公司位置</h2>
+        </div>
+        <div class="map-placeholder">
+            <p>地图区域（可接入百度地图或高德地图API）</p>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>安徽数智互娱科技有限公司</h4>
+                    <p>专注于数字化创新与互动娱乐技术</p>
+                </div>
+                <div class="footer-section">
+                    <h4>快速链接</h4>
+                    <ul>
+                        <li><a href="products.html">产品服务</a></li>
+                        <li><a href="solutions.html">解决方案</a></li>
+                        <li><a href="about.html">关于我们</a></li>
+                        <li><a href="contact.html">联系我们</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>联系方式</h4>
+                    <ul>
+                        <li>邮箱：info@ahszhy.tech</li>
+                        <li>电话：+86 187 1516 7070</li>
+                        <li>地址：安徽省合肥市</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 安徽数智互娱科技有限公司 版权所有 | <a href="#">ICP备案号</a> | <a href="privacy.html">隐私政策</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

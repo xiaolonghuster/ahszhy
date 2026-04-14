@@ -1,0 +1,361 @@
+# AI图片生成提示词集合
+# 适用于 Midjourney, DALL-E, 文心一格, 通义万相等AI工具
+
+================================================================================
+                          团队成员照片（6张）
+================================================================================
+
+【1. CEO - 男性，45岁】
+---
+Professional corporate portrait of a Chinese male CEO,
+45 years old, wearing a navy blue business suit with white shirt,
+confident and friendly smile, approachable demeanor,
+modern office background slightly blurred,
+natural studio lighting from soft box,
+sharp focus on face, professional headshot,
+photorealistic, high quality, 8K resolution,
+business leader, technology executive, mature and wise,
+--ar 1:1 --q 2 --style professional
+
+
+【2. CTO - 女性，38岁】
+---
+Professional headshot of Chinese female CTO,
+38 years old, wearing white shirt and dark gray blazer,
+intelligent and confident expression, slight smile,
+tech office background with monitors and code,
+natural lighting, professional photography,
+technology executive, modern business portrait,
+glasses optional, professional makeup,
+photorealistic, high quality, sharp details,
+--ar 1:1 --q 2 --style professional
+
+
+【3. 产品经理 - 男性，32岁】
+---
+Professional portrait of young Chinese male product manager,
+32 years old, wearing casual business attire,
+smart casual shirt, no tie,
+friendly and approachable expression,
+modern workspace background,
+natural lighting, contemporary style,
+technology professional, innovative,
+photorealistic, high quality,
+--ar 1:1 --q 2
+
+
+【4. UI设计师 - 女性，28岁】
+---
+Professional portrait of Chinese female UI designer,
+28 years old, wearing creative casual attire,
+colorful or stylish clothing, artistic vibe,
+creative and friendly expression,
+design studio background with screens,
+natural lighting, modern creative industry style,
+young professional, design thinking,
+photorealistic, high quality,
+--ar 1:1 --q 2
+
+
+【5. 开发工程师1 - 男性，30岁】
+---
+Professional portrait of Chinese male software engineer,
+30 years old, wearing casual tech company attire,
+hoodie or polo shirt, relaxed style,
+focused and intelligent expression,
+tech office with multiple monitors background,
+natural lighting, startup culture vibe,
+developer, programmer, technology expert,
+photorealistic, high quality,
+--ar 1:1 --q 2
+
+
+【6. 开发工程师2 - 女性，26岁】
+---
+Professional portrait of young Chinese female developer,
+26 years old, wearing casual tech attire,
+comfortable and professional clothing,
+bright and energetic expression,
+modern coding workspace background,
+natural lighting, tech industry style,
+young talent, software engineer,
+photorealistic, high quality,
+--ar 1:1 --q 2
+
+
+================================================================================
+                        产品界面配图（6张）
+================================================================================
+
+【1. 智能互动平台】
+---
+Modern AI chatbot dashboard interface,
+clean blue and white color scheme (#0071e3),
+showing conversation bubbles and chat interface,
+real-time analytics panel with user statistics,
+data visualization charts and graphs,
+minimalist design, professional UI/UX,
+technology background with subtle gradients,
+corporate software design, enterprise level,
+high quality render, 4K, modern and sleek,
+--ar 4:3 --style modern
+
+
+【2. 数字娱乐解决方案】
+---
+Immersive VR/AR gaming interface,
+vibrant colors with purple and pink gradients,
+showing virtual reality environment,
+gamification elements and interactive features,
+3D models and holographic displays,
+futuristic entertainment technology,
+high-tech digital entertainment platform,
+cinematic lighting, exciting and dynamic,
+high quality render, 4K,
+--ar 4:3 --style futuristic
+
+
+【3. 企业数字化平台】
+---
+Enterprise management dashboard interface,
+clean corporate blue theme,
+showing workflow charts and project management,
+team collaboration tools and calendars,
+business intelligence charts and KPIs,
+professional office software design,
+organized and efficient layout,
+modern enterprise application,
+high quality render, 4K,
+--ar 4:3 --style professional
+
+
+【4. 云计算服务】
+---
+Cloud computing infrastructure visualization,
+modern tech blue and white color scheme,
+showing server racks and cloud network,
+data center architecture diagram,
+distributed computing nodes connected,
+technological and scalable design,
+enterprise cloud service platform,
+professional and reliable visual,
+high quality render, 4K,
+--ar 4:3 --style technical
+
+
+【5. 大数据分析平台】
+---
+Big data analytics dashboard,
+dark theme with colorful data visualizations,
+showing real-time data streams and charts,
+multiple graphs, pie charts, line charts,
+heat maps and geographical data display,
+professional data science interface,
+complex but organized information,
+modern analytics platform design,
+high quality render, 4K,
+--ar 4:3 --style analytical
+
+
+【6. 技术咨询服务】
+---
+Professional business consulting scene,
+modern meeting room with large screen,
+presentation slides showing technical diagrams,
+consultants and clients in discussion,
+collaborative and professional atmosphere,
+enterprise consulting service visualization,
+clean and professional environment,
+high quality photography style,
+--ar 4:3 --style professional
+
+
+================================================================================
+                        办公场景照片（4张）
+================================================================================
+
+【1. 开放式办公区】
+---
+Modern technology company office in China,
+open workspace with multiple desks and workstations,
+young professionals working on computers and laptops,
+natural lighting from large floor-to-ceiling windows,
+contemporary furniture in blue and white colors,
+indoor plants and greenery,
+clean and organized, productive atmosphere,
+architectural photography style,
+professional quality, wide angle lens,
+bright and airy, inspirational workspace,
+--ar 3:2 --style architectural
+
+
+【2. 会议室场景】
+---
+Modern conference room in tech company,
+team meeting in progress with diverse group,
+large screen display showing presentation,
+glass walls and contemporary design,
+natural lighting, professional atmosphere,
+collaborative discussion and brainstorming,
+technology industry office setting,
+clean and organized meeting space,
+professional photography, wide angle,
+--ar 3:2 --style professional
+
+
+【3. 休息区/茶水间】
+---
+Modern office break room and pantry area,
+comfortable seating with sofas and chairs,
+coffee machine and refreshments area,
+relaxed and friendly atmosphere,
+contemporary interior design with plants,
+natural lighting, casual workspace culture,
+tech company lifestyle and benefits,
+clean and inviting space,
+professional photography,
+--ar 3:2 --style lifestyle
+
+
+【4. 前台接待区】
+---
+Modern corporate reception area,
+sleek front desk with company logo display,
+professional receptionist area,
+contemporary interior design in blue tones,
+natural lighting, welcoming atmosphere,
+clean lines and minimalist style,
+professional corporate environment,
+technology company aesthetic,
+high quality architectural photography,
+--ar 3:2 --style architectural
+
+
+================================================================================
+                      行业解决方案配图（4张）
+================================================================================
+
+【1. 零售电商解决方案】
+---
+Modern retail and e-commerce technology,
+shopping scene with digital integration,
+mobile shopping app interface on smartphone,
+warehouse automation and logistics,
+online and offline retail integration,
+clean and professional visualization,
+technology enabling retail business,
+high quality render, contemporary style,
+--ar 5:3 --style commercial
+
+
+【2. 教育培训解决方案】
+---
+Online education platform interface,
+virtual classroom with video conferencing,
+students learning on tablets and computers,
+interactive learning tools and features,
+modern educational technology,
+clean and user-friendly design,
+engaging and effective learning environment,
+professional and educational atmosphere,
+high quality render,
+--ar 5:3 --style educational
+
+
+【3. 文旅娱乐解决方案】
+---
+Tourism and entertainment technology,
+AR/VR experience in museum or scenic spot,
+digital interactive displays and guides,
+tourists using mobile apps and devices,
+immersive cultural and entertainment experience,
+modern tourism technology integration,
+engaging and innovative visualization,
+high quality photography,
+--ar 5:3 --style experiential
+
+
+【4. 企业服务解决方案】
+---
+Enterprise business services platform,
+corporate office automation and management,
+digital workflow and process optimization,
+team collaboration and productivity tools,
+professional business software interface,
+clean and efficient design,
+enterprise-grade solution visualization,
+high quality render, professional style,
+--ar 5:3 --style corporate
+
+
+================================================================================
+                          Logo设计提示词
+================================================================================
+
+【公司Logo】
+---
+Modern minimalist company logo design,
+"数智互娱" text in Chinese characters,
+technology and digital innovation theme,
+incorporating binary code or digital elements (0 and 1),
+blue color scheme (#0071e3),
+clean and professional design,
+suitable for technology company,
+scalable vector style,
+modern sans-serif font,
+professional and trustworthy brand identity,
+--style logo
+
+
+【简化版Logo】
+---
+Simplified logo icon,
+abstract symbol representing digital and entertainment,
+combining numbers 0 and 1 creatively,
+circular or geometric shape,
+blue gradient color,
+modern and tech-focused design,
+minimalist and memorable,
+suitable for favicon and small sizes,
+--style icon
+
+
+================================================================================
+                            使用说明
+================================================================================
+
+【通用技巧】
+1. 根据具体需求调整提示词细节
+2. 可以添加 "--seed" 参数保持风格一致
+3. 使用 "--no" 参数排除不需要的元素
+4. 调整 "--ar" 比例适应不同尺寸需求
+
+【Midjourney特定参数】
+--ar 1:1     # 正方形（团队照片）
+--ar 4:3     # 产品界面
+--ar 3:2     # 办公场景
+--ar 5:3     # 解决方案
+--q 2        # 高质量
+--style      # 风格控制
+
+【国内AI工具】
+- 文心一格：复制中文描述部分
+- 通义万相：可以直接用中文，更简洁
+- 6pen：支持中英文混合
+
+【后期处理】
+1. 下载高分辨率版本
+2. 使用PS或Figma调整尺寸
+3. TinyPNG压缩优化
+4. 添加到网站对应目录
+
+================================================================================
+
+生成后记得：
+✓ 检查图片质量和细节
+✓ 确保尺寸符合要求
+✓ 压缩文件大小
+✓ 统一色调和风格
+✓ 备份原始高清图
+
+联系支持：info@ahszhy.tech | +86 187 1516 7070

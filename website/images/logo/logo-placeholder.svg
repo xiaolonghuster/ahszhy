@@ -1,0 +1,21 @@
+<svg width="200" height="60" viewBox="0 0 200 60" xmlns="http://www.w3.org/2000/svg">
+  <!-- 背景 -->
+  <rect width="200" height="60" fill="transparent"/>
+
+  <!-- 图标部分 - 数字化符号 -->
+  <g transform="translate(10, 15)">
+    <!-- 外圆 -->
+    <circle cx="15" cy="15" r="14" fill="none" stroke="#0071e3" stroke-width="2"/>
+
+    <!-- 数字"0"和"1"组合 -->
+    <text x="15" y="22" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#0071e3" text-anchor="middle">01</text>
+  </g>
+
+  <!-- 文字部分 -->
+  <text x="50" y="25" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="18" font-weight="600" fill="#1d1d1f">
+    数智互娱
+  </text>
+  <text x="50" y="42" font-family="Arial, sans-serif" font-size="10" fill="#6e6e73" letter-spacing="1">
+    AHSZHY TECH
+  </text>
+</svg>
